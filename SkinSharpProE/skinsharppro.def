@@ -1,0 +1,3 @@
+﻿LIBRARY "skinsharppro.fne"
+EXPORTS
+    GetNewInf @1

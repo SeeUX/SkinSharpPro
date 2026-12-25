@@ -1,0 +1,277 @@
+{
+  "platforms": [
+    "x64",
+    "Win32"
+  ],
+  "resizable": {
+    "states": [
+      {
+        "stage": "attach",
+        "geometry": "0 496x170 client (4,25) 488x141 region=3 style=14cf0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          410,
+          3,
+          426,
+          19
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "rename",
+        "geometry": "1 496x170 client (4,25) 488x141 region=3 style=14cf0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          410,
+          3,
+          426,
+          19
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "black + resize",
+        "geometry": "2 504x180 client (4,26) 496x150 region=2 style=14cf0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          407,
+          5,
+          423,
+          21
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "reactivate",
+        "geometry": "3 504x180 client (4,26) 496x150 region=2 style=14cf0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          407,
+          5,
+          423,
+          21
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "inactive",
+        "geometry": "4 504x180 client (4,26) 496x150 region=2 style=14cf0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          407,
+          5,
+          423,
+          21
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "activate + icon",
+        "geometry": "5 504x180 client (4,26) 496x150 region=2 style=14cf0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          407,
+          5,
+          423,
+          21
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      }
+    ],
+    "detach": "after client 496 x 150 region=0",
+    "reference_detach": "after client 496 x 150 region=3"
+  },
+  "fixed": {
+    "states": [
+      {
+        "stage": "attach",
+        "geometry": "0 496x170 client (4,25) 488x141 region=3 style=16ca0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          410,
+          3,
+          426,
+          19
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "rename",
+        "geometry": "1 496x170 client (4,25) 488x141 region=3 style=16ca0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          410,
+          3,
+          426,
+          19
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "black + resize",
+        "geometry": "2 504x180 client (4,26) 496x150 region=2 style=16ca0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          407,
+          5,
+          423,
+          21
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "reactivate",
+        "geometry": "3 504x180 client (4,26) 496x150 region=2 style=16ca0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          407,
+          5,
+          423,
+          21
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "inactive",
+        "geometry": "4 504x180 client (4,26) 496x150 region=2 style=16ca0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          407,
+          5,
+          423,
+          21
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "activate + icon",
+        "geometry": "5 504x180 client (4,26) 496x150 region=2 style=16ca0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          407,
+          5,
+          423,
+          21
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      }
+    ],
+    "detach": "after client 496 x 150 region=0",
+    "reference_detach": "after client 496 x 150 region=3"
+  },
+  "menu": {
+    "states": [
+      {
+        "stage": "attach",
+        "geometry": "0 496x175 client (4,50) 488x121 region=3 style=14cf0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          410,
+          3,
+          426,
+          19
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "rename",
+        "geometry": "1 496x175 client (4,50) 488x121 region=3 style=14cf0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          410,
+          3,
+          426,
+          19
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "black + resize",
+        "geometry": "2 504x180 client (4,46) 496x130 region=2 style=14cf0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          407,
+          5,
+          423,
+          21
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "reactivate",
+        "geometry": "3 504x180 client (4,46) 496x130 region=2 style=14cf0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          407,
+          5,
+          423,
+          21
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "inactive",
+        "geometry": "4 504x180 client (4,46) 496x130 region=2 style=14cf0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          407,
+          5,
+          423,
+          21
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      },
+      {
+        "stage": "activate + icon",
+        "geometry": "5 504x180 client (4,46) 496x130 region=2 style=14cf0000",
+        "unexpected_client_pixels": 0,
+        "total_rgb_differences": 192,
+        "vendor_glyph_rect": [
+          407,
+          5,
+          423,
+          21
+        ],
+        "outside_glyph_differences": 0,
+        "below_caption_differences": 0
+      }
+    ],
+    "detach": "after client 496 x 130 region=0",
+    "reference_detach": "after client 496 x 130 region=3"
+  },
+  "title_font": "SkinSharp bold (explicit)"
+}

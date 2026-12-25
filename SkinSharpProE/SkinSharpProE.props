@@ -1,0 +1,40 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <EHome Condition="'$(EHome)'==''">C:\Program Files (x86)\e</EHome>
+    <SkinSharpPrefix Condition="'$(SkinSharpPrefix)'==''">$(MSBuildThisFileDirectory)..\SkinSharpPro\</SkinSharpPrefix>
+    <OutDir>$(MSBuildThisFileDirectory)bin\$(Configuration)\</OutDir>
+    <IntDir>$(MSBuildThisFileDirectory)obj\$(ProjectName)\$(Configuration)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+    <TargetName Condition="'$(ConfigurationType)'=='StaticLibrary'">skinsharppro_static</TargetName>
+    <TargetName Condition="'$(ConfigurationType)'=='DynamicLibrary'">skinsharppro</TargetName>
+    <TargetExt Condition="'$(ConfigurationType)'=='DynamicLibrary'">.fne</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization Condition="'$(Configuration)'=='Release'">MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalIncludeDirectories>$(IntDir);$(EHome)\sdk\cpp\elib;$(SkinSharpPrefix);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>SKINH_LIB;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(ConfigurationType)'=='StaticLibrary'">__E_STATIC_LIB;SKINH_LIB;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalOptions>/source-charset:.936 /execution-charset:.936 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <ModuleDefinitionFile>skinsharppro.def</ModuleDefinitionFile>
+      <SubSystem>Windows</SubSystem>
+      <IgnoreImportLibrary>true</IgnoreImportLibrary>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="Bridge.h" />
+    <ClInclude Include="CommandList.inc" />
+  </ItemGroup>
+  <Target Name="PrepareSdk" BeforeTargets="ClCompile" Inputs="$(EHome)\sdk\cpp\elib\lib2.h;$(ProjectDir)prepare_sdk.py" Outputs="$(IntDir)EApi.h">
+    <Exec Command="py -3 -B &quot;$(ProjectDir)prepare_sdk.py&quot; &quot;$(EHome)\sdk\cpp\elib\lib2.h&quot; &quot;$(IntDir)EApi.h&quot;" />
+  </Target>
+</Project>

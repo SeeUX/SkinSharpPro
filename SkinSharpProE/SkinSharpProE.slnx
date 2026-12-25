@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SkinSharpProEStatic.vcxproj" />
+  <Project Path="SkinSharpProE.vcxproj" />
+</Solution>

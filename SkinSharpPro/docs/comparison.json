@@ -1,0 +1,130 @@
+{
+  "matched_exports": 43,
+  "extensions": {
+    "SkinH_SetTitleFontW": 44,
+    "SkinH_SetSmoothGradient": 45,
+    "SkinH_SetDoubleBuffer": 46
+  },
+  "platforms": [
+    "x64",
+    "Win32"
+  ],
+  "samples": {
+    "七彩条幅.she": {
+      "original": [
+        {
+          "matched": 302,
+          "pixels": 110994,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        },
+        {
+          "matched": 302,
+          "pixels": 533357,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        }
+      ],
+      "43,20,10": [
+        {
+          "matched": 302,
+          "pixels": 110994,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        },
+        {
+          "matched": 302,
+          "pixels": 533357,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        }
+      ],
+      "-120,-40,-25": [
+        {
+          "matched": 302,
+          "pixels": 110994,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        },
+        {
+          "matched": 302,
+          "pixels": 533357,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        }
+      ],
+      "reset": [
+        {
+          "matched": 302,
+          "pixels": 110994,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        },
+        {
+          "matched": 302,
+          "pixels": 533357,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        }
+      ]
+    },
+    "黑色.she": {
+      "original": [
+        {
+          "matched": 302,
+          "pixels": 80926,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        },
+        {
+          "matched": 302,
+          "pixels": 484852,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        }
+      ],
+      "43,20,10": [
+        {
+          "matched": 302,
+          "pixels": 80926,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        },
+        {
+          "matched": 302,
+          "pixels": 484852,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        }
+      ],
+      "-120,-40,-25": [
+        {
+          "matched": 302,
+          "pixels": 80926,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        },
+        {
+          "matched": 302,
+          "pixels": 484852,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        }
+      ],
+      "reset": [
+        {
+          "matched": 302,
+          "pixels": 80926,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        },
+        {
+          "matched": 302,
+          "pixels": 484852,
+          "different_pixels": 0,
+          "mismatch_slots": []
+        }
+      ]
+    }
+  }
+}

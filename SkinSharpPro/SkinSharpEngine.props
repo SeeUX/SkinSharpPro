@@ -1,0 +1,19 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- Source manifest shared with the independent Win32 E support library. -->
+  <ItemGroup>
+    <ClInclude Include="$(SkinSharpPrefix)SkinH.h" />
+    <ClInclude Include="$(SkinSharpPrefix)Engine.h" />
+    <ClInclude Include="$(SkinSharpPrefix)Controls.h" />
+    <ClCompile Include="$(SkinSharpPrefix)SkinSharpPro.cpp" />
+    <ClCompile Include="$(SkinSharpPrefix)Theme.cpp" />
+    <ClCompile Include="$(SkinSharpPrefix)Nine.cpp" />
+    <ClCompile Include="$(SkinSharpPrefix)Windows.cpp" />
+    <ClCompile Include="$(SkinSharpPrefix)Controls.cpp" />
+    <ClCompile Include="$(SkinSharpPrefix)Frame.cpp" />
+    <ClCompile Include="$(SkinSharpPrefix)Chrome.cpp" />
+    <ClCompile Include="$(SkinSharpPrefix)Popup.cpp" />
+    <ClCompile Include="$(SkinSharpPrefix)third_party\lzma\LzmaDec.c">
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+  </ItemGroup>
+</Project>
